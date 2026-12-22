@@ -19,6 +19,16 @@ body {
   position: relative;
 }
 
+.game-title {
+  text-align: center;
+  font-family: "Courier New", monospace;
+  font-size: 2rem;
+  letter-spacing: 4px;
+  color: #00e5ff;
+  text-shadow: 0 0 10px rgba(0, 229, 255, 0.6);
+  margin-bottom: 16px;
+}
+
 .game-container {
   display: flex;
   gap: 20px;
